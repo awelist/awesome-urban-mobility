@@ -1,28 +1,26 @@
-# Awesome Urban Mobility [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Urban Mobility
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Public Transit Data Standards](#public-transit-data-standards)
+- [Multimodal Routing & Journey Planning](#multimodal-routing-journey-planning)
+- [Mobility-as-a-Service (MaaS) & Shared Mobility](#mobility-as-a-service-maas-shared-mobility)
+- [Traffic Simulation & Demand Modeling](#traffic-simulation-demand-modeling)
+  - [Microscopic & Macroscopic Simulators](#microscopic-macroscopic-simulators)
+  - [Accessibility & Isochrone Analytics](#accessibility-isochrone-analytics)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for urban mobility, public transit data standards, Mobility-as-a-Service (MaaS) frameworks, micromobility protocols, and multi-modal routing engines.
 
 Urban mobility technology enables sustainable, efficient, and accessible transportation networks through open transit data standards, shared mobility data protocols, dynamic routing engines, and integrated MaaS solutions. This list is intended for transit data engineers, urban transport planners, mobility software developers, and municipal transportation leads.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Public Transit Data Standards](#public-transit-data-standards)
-- [Multimodal Routing & Journey Planning](#multimodal-routing--journey-planning)
-- [Mobility-as-a-Service (MaaS) & Shared Mobility](#mobility-as-a-service-maas--shared-mobility)
-- [Traffic Simulation & Demand Modeling](#traffic-simulation--demand-modeling)
-  - [Microscopic & Macroscopic Simulators](#microscopic--macroscopic-simulators)
-  - [Accessibility & Isochrone Analytics](#accessibility--isochrone-analytics)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Public Transit Data Standards
 
@@ -80,4 +78,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
